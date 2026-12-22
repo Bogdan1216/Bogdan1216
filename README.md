@@ -1,44 +1,52 @@
-# Hi, I'm Bogdan Tomoiaga
+# Hi, I'm Bogdan Tomoiaga 👋
 
-I'm a second-year Computer Science student at **Babeș-Bolyai University** in Cluj-Napoca, Romania, interested in Software and AI Engineering. I work mostly in Java.
+Second-year Computer Science student at **Babeș-Bolyai University**, Cluj-Napoca, Romania.
 
-## About Me
+I build backend and full-stack applications, primarily using Java, with a growing interest in AI Engineering.
 
-- I take **ownership** of what I build, from the first design decision to fixing issues after release.
-- I start with the business problem and look for the simplest solution that fits the budget and timeline.
-- I like talking through technical decisions with people who see things differently. It helps me spot what I've missed.
+[LinkedIn](https://www.linkedin.com/in/bogdan-tomoiaga-6024342a3/)
 
-## Technical Skills
+## 🚀 Featured Projects
 
-- **Languages:** Java, TypeScript, Python, SQL, C, C++
-- **Frameworks & Libraries:** Spring Boot, React, React Native, Electron
-- **Databases:** PostgreSQL, SQL Server
-- **Tools & Technologies:** Git, Docker, Testcontainers, Flyway, Supabase
+### AutoITP Management
+Desktop and Android apps that save **about two hours of admin work per day** across two vehicle inspection stations.
 
-## Featured Projects
+### [CommerceCore](https://github.com/Bogdan1216/CommerceCore)
+Spring Boot e-commerce platform with Stripe payments and stock reservations that prevent overselling.
 
-- **AutoITP Management** — I built desktop and Android apps that save **about two hours of admin work per day** across two vehicle inspection stations.
-- [CommerceCore](https://github.com/Bogdan1216/CommerceCore) — A Spring Boot e-commerce platform with Stripe payments and stock reservations that prevent overselling.
-- [Chess](https://github.com/Bogdan1216/Chess) — A chess engine I wrote in Java with minimax, alpha-beta pruning and a JavaFX interface.
+### [Chess](https://github.com/Bogdan1216/Chess)
+A chess engine built from scratch in Java, featuring minimax, alpha-beta pruning and a JavaFX interface.
 
-## Hackathons & Achievements
+## 🏆 Hackathons & Contests
 
-- **PoliHack v20** — **1st place in Web Dev with AI**. I worked with a furniture manufacturer to map out how orders become production plans, then helped our team turn that process into an AI prototype.
-- **BANK/RUPT** — Backend Tech Lead for SeekGrowth. I designed the database, built the APIs and delivered our team's pitch.
-- [Cloudflight Coding Contest](https://github.com/Bogdan1216/cloudflight-coding-contest) — Trained a game agent for the AI track using reinforcement learning and Monte Carlo tree search.
+- **PoliHack v20: 1st place, Web Dev with AI.** I worked with a furniture manufacturer to map how orders become production plans, then helped our team turn that process into an AI prototype.
+- **BANK/RUPT: Backend Tech Lead, SeekGrowth.** I designed the database, built the APIs and delivered our team's pitch.
+- **[Cloudflight Coding Contest](https://github.com/Bogdan1216/cloudflight-coding-contest):** Trained a game agent for the AI track using reinforcement learning and Monte Carlo tree search.
 
-## Community & Volunteering
+## 🛠️ Tech Stack
 
-- **Google Developer Groups on Campus UBB** — Core Team Member
-- **Cluj Startups** — Volunteer
-- **Romanian Science Festival** — Volunteer
+| Area | Technologies |
+|---|---|
+| **Languages** | Java, TypeScript, Python, SQL, C, C++ |
+| **Frameworks & Libraries** | Spring Boot, JavaFX, React, React Native, Electron |
+| **Databases** | PostgreSQL, SQL Server |
+| **Tools** | Git, Maven, Gradle, Docker, Testcontainers, Flyway, Supabase |
 
-## Interests
+## 🎯 Interests
 
 - Backend Engineering & Software Architecture
 - Artificial Intelligence & AI Agents
 - System Design & Clean Code
 
-## Connect with Me
+## 💡 How I Work
 
-[LinkedIn](https://www.linkedin.com/in/bogdan-tomoiaga-6024342a3/)
+- I take **ownership** of my work, from the first design decision to fixing issues after release.
+- I start with the business problem and look for the simplest solution that fits the budget and timeline.
+- I value teamwork, open communication and constructive feedback.
+- I care about writing code that others can understand, maintain and build upon.
+
+## 🤝 Community
+
+- **Google Developer Groups on Campus UBB:** Core Team Member
+- **Cluj Startups:** Volunteer
+- **Romanian Science Festival:** Volunteer
