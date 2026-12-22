@@ -49,4 +49,3 @@ A chess engine built from scratch in Java, featuring minimax, alpha-beta pruning
 
 - **Google Developer Groups on Campus UBB:** Core Team Member
 - **Cluj Startups:** Volunteer
-- **Romanian Science Festival:** Volunteer
